@@ -1,0 +1,12 @@
+====================================================
+ RELATORIO FINAL DE MONITORIZACAO DE SENSORES 
+====================================================
+
+1. ESTATISTICAS DOS SENSORES:
+- ID 103 (Camara Frigorifica) | Limite: 4.00 | Media: 5.50 | Min: 5.50 | Max: 5.50
+- ID 102 (Sala Servidores) | Limite: 24.00 | Media: 21.50 | Min: 21.50 | Max: 21.50
+- ID 101 (Caldeira Principal) | Limite: 85.50 | Media: 83.60 | Min: 80.00 | Max: 87.20
+
+2. ALARMES ATIVOS NA PILHA:
+- Sensor 103 (Camara Frigorifica) as 02h: 5.50 (Limite: 4.00)
+- Sensor 101 (Caldeira Principal) as 01h: 87.20 (Limite: 85.50)
