@@ -2,6 +2,12 @@
 **Instituicao:** UNISOM - Universidade Sociotecnica de Mocambique
 **Curso:** Engenharia Electronica - 1.o Ano | **Disciplina:** Programacao II
 **Docente:** dr. Daniel Gimo
+
+### Membros do Grupo:
+* Chánia Eduardo Machava
+* Eduardo Machava
+* Jorge Zacarias
+
 ## 1. Descricao do Projecto
 Sistema em linguagem C para monitorizacao de sensores de temperatura em 
 laboratorio. O programa gere sensores dinamicamente atraves de lista ligada, 
